@@ -1,0 +1,63 @@
+body{
+font-family: Arial;
+background:#e6e6e6;
+margin:0;
+}
+
+/* halaman utama */
+
+.container{
+display:flex;
+align-items:center;
+justify-content:center;
+height:100vh;
+gap:60px;
+}
+
+.foto{
+width:260px;
+border-radius:20px;
+}
+
+.text h2{
+color:#c76a2c;
+}
+
+.text h1{
+font-size:60px;
+font-weight:bold;
+color:#d65a0a;
+margin:10px 0;
+}
+
+.text p{
+margin-top:20px;
+}
+
+.menu a{
+text-decoration:none;
+margin-right:20px;
+font-weight:bold;
+color:black;
+}
+
+.menu a:hover{
+color:#d65a0a;
+}
+
+/* halaman lain */
+
+.page{
+width:700px;
+margin:100px auto;
+text-align:center;
+}
+
+.page h1{
+font-size:45px;
+}
+
+a{
+text-decoration:none;
+font-weight:bold;
+}
